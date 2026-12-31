@@ -10,7 +10,8 @@
 
 * **Versión:** 1.0 (64-bit)
 * **Tamaño:** ~3.6 GB
-* **Enlace directo:** [Descargar haliOS-1.0-64bit.iso (Google Drive)]https://drive.google.com/file/d/13E9jvVk0xZ5AdBSTMpBEhm-GiphOUdGH/view?usp=sharing
+* **Enlace directo:** [Descargar haliOS-1.0-64bit.iso (Google Drive)](TU_ENLACE_DE_DRIVE_AQUI)
+* **SHA256:** `E2B2BA7C580E2AC8A73D1C28ED8DADCBFD6AA1F8BE91100B1BD2CE8E25B12CBC`
 
 ## Requisitos mínimos recomendados
 
@@ -21,7 +22,7 @@
 
 ## Cómo probar o instalar
 
-1. Descarga el archivo `haliOS-1.0-64bit.iso`.
+1. Descarga el archivo `haliOS-1.0-64bit.iso` y verifica opcionalmente su integridad con el hash `SHA256` indicado arriba.
 2. Pruébalo en una máquina virtual (**VirtualBox** o **VMware**) o grábalo en una memoria USB de al menos 8 GB usando **Rufus** o **Ventoy**.
 3. Arranca desde la USB para probarlo en modo *Live* o haz clic en **Install haliOS** en el escritorio para instalarlo en tu equipo.
 
